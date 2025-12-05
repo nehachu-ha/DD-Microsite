@@ -1,0 +1,50 @@
+.pcg-overview-section {
+    scroll-margin-top: 165px;
+
+    &__content {
+        display: flex;
+        align-items: flex-start;
+        gap: 100px;
+
+        @include media-breakpoint-down(lg) {
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+    }
+
+    &__desc {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    &__title {
+        margin-bottom: 0;
+    }
+
+    &__text {
+        @include disable-rte-spacing();
+    }
+
+    &__image {
+        flex: 1;
+        @include pcg-responsive-block(1.36, 1);
+        border-radius: 20px;
+    }
+}
+
+.pcg-overview-section--info {
+    scroll-margin-top: unset;
+    background-color: $gray-color;
+
+    .pcg-overview-section {
+        &__title {
+            color: $blue-color;
+        }
+
+        &__btn {
+            align-self: flex-start;
+        }
+    }
+}

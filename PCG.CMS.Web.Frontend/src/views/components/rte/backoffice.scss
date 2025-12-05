@@ -1,0 +1,6 @@
+.pcg-rte-wrapper--backoffice {
+    @include pcg-rte-wrapper-base() {
+        background-color: $white-color;
+        padding: 10px;
+    }
+}

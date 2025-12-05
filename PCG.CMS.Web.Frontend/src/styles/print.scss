@@ -1,0 +1,11 @@
+@import "variables";
+
+@media print {
+    .pcg-header,
+    .pcg-footer,
+    .pcg-page-rating,
+    .pcg-pagination,
+    .pcg-content-grid__sidebar {
+        display: none;
+    }
+}

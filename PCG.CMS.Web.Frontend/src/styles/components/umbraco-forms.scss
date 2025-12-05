@@ -1,0 +1,70 @@
+.umbraco-forms-form form {
+    .row-fluid {
+        display: flex;
+    }
+
+    label {
+        margin-bottom: 0;
+        display: inline-block;
+    }
+
+    fieldset {
+        padding: 0;
+        margin-bottom: 0;
+    }
+
+    input.text,
+    textarea,
+    select,
+    input.datepickerfield {
+        max-width: 100% !important;
+        width: 100%;
+        margin: 0;
+        padding: 1rem;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+        color: $navy-color;
+        background-color: $white-color;
+        border: 1px solid $light-purple-color;
+        border-radius: 6px;
+        box-shadow: none;
+
+        &.input-validation-error {
+            border-color: $red;
+        }
+    }
+
+    span.checkboxlist {
+        padding: 0;
+    }
+
+    .checkboxlist input {
+        margin-left: 0.5rem;
+    }
+
+    .umbraco-forms-container {
+        @include media-breakpoint-down(md) {
+            width: 100%;
+        }
+    }
+
+    .umbraco-forms-field {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 1.25rem;
+    }
+
+    .umbraco-forms-label {
+        margin-bottom: 0.5rem;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+    }
+
+    .btn.primary {
+        @extend .pcg-main-button;
+    }
+
+    span.field-validation-error {
+        color: $red;
+    }
+}

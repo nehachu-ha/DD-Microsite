@@ -1,0 +1,46 @@
+<article class="pcg-client-slider pcg-slick-slider js-pcg-client-slider">
+    {{#repeat 7}}
+        <div class="pcg-client-slider__item pcg-slick-slider-item">
+            <div class="pcg-client-slider__content">
+                <a href="#" class="pcg-client-slider__link">
+                    <img src="../../../../media/client-slider-image.png" class="pcg-client-slider__img" alt="Stroud Logo">
+                </a>
+            </div>
+        </div>
+    {{/repeat}}
+</article>
+
+<script type="text/javascript">
+    $(function () {
+        const $sliderContext = $('.js-pcg-client-slider');
+
+        $.pcg.widgets.homeSlickComponent.init($sliderContext, {
+            dots: false,
+            arrows: false,
+            slidesToShow: 5,
+            infinite: true,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            responsive: [
+                {
+                    breakpoint: 1400,
+                    settings: {
+                        slidesToShow: 4
+                    }
+                },
+                {
+                    breakpoint: 1200,
+                    settings: {
+                        slidesToShow: 3
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                }
+            ]
+        });
+    });
+</script>

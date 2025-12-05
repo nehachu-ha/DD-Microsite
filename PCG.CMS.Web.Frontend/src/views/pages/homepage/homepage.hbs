@@ -1,0 +1,13 @@
+{{#extend "_content-layout" title="Homepage" isHomepage="true"}}
+    {{#content "content-body"}}
+        <div class="pcg-homepage">
+            {{> ../../components/stats-block/stats-block}}
+            {{> ../../components/persona-block/persona-block}}
+            {{> ../../components/clients-block/clients-block}}
+            {{> ../../components/overview-section/overview-section isInfoBlock="true"}}
+            {{> ../../components/solution-block/solution-block}}
+            {{> ../../components/case-studies-section/case-studies-section}}
+            {{> ../../components/contact-section/contact-section}}
+        </div>
+    {{/content}}
+{{/extend}}

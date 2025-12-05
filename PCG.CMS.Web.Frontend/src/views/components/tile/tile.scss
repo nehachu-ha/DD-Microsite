@@ -1,0 +1,48 @@
+.pcg-tile {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+    background-color: $white-color;
+    text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+
+    @include hover-focus-active() {
+        border-color: $light-purple-color-100;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.08);
+    }
+
+    &__image {
+        aspect-ratio: 4/3;
+        object-fit: cover;
+    }
+
+    &__desc {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1.25rem;
+    }
+
+    &__title {
+        margin-bottom: 0;
+        font-size: $h4-font-size;
+        font-weight: $font-weight-semibold;
+        color: $blue-color;
+    }
+
+    &__text {
+        @include disable-rte-spacing();
+        color: $purple-color;
+    }
+
+
+    &--secondary {
+        .pcg-tile__image {
+            aspect-ratio: 4/5;
+        }
+    }
+}

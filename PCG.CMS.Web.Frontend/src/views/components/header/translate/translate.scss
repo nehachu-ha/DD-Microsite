@@ -1,0 +1,43 @@
+.pcg-translate {
+    .skiptranslate.goog-te-gadget {
+        display: flex;
+        align-items: center;
+        font-size: 0;
+
+        > div {
+            display: flex;
+            position: relative;
+            background-color: transparent;
+            border: 0;
+        }
+
+        > span {
+            display: none;
+        }
+
+        .goog-te-combo {
+            max-width: 10rem;
+            margin: 0;
+            font-family: $font-family-base;
+            font-size: $font-size-18;
+            font-weight: $font-weight-bold;
+            color: $white-color;
+            background-color: transparent;
+            border: 0;
+            appearance: none;
+            cursor: pointer;
+
+            @include hover-focus-active() {
+                text-decoration: underline;
+            }
+
+            option {
+                color: $navy-color;
+            }
+
+            @include media-breakpoint-down(lg) {
+                font-size: $font-size-base;
+            }
+        }
+    }
+}

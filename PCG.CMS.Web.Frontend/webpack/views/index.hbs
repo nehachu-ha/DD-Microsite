@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="UTF-8">
+    <meta name="description" content="description">
+    <meta name="keywords" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CMS-WEB-FRONTEND</title>
+    <link rel="shortcut icon" href="#">
+    <link href="/content/dev-server/styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="view-list-wrapper">
+    <h1 class="title">PAGES MARKUP</h1>
+    <ol class="views-list">
+        {{#pages this}}
+            <li class="view">
+                <a href="/{{this}}">{{this}}</a>
+            </li>
+        {{/pages}}
+    </ol>
+</div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<header class="pcg-header pcg-contrast__bg-extra">
+    {{> ./noscript/noscript}}
+    {{> ./skip-content/skip-content}}
+    <div class="pcg-header__top pcg-contrast__bg-main">
+        <div class="pcg-header__inner container">
+            {{> ./translate/translate}}
+            <nav class="pcg-header__top-menu" aria-label="Top Menu">
+                <ul class="pcg-nav-list">
+                    {{#repeat 2}}
+                        <li class="pcg-nav-list__item">
+                            <a href="#" class="pcg-nav-list__link">Some link</a>
+                        </li>
+                    {{/repeat}}
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="pcg-header__main navbar navbar-expand-lg pcg-contrast__border-main">
+        <div class="pcg-header__content container">
+            {{> ./search-modal-mobile/search-modal-mobile}}
+            <a href="/" class="pcg-header__logo">
+                <img src="../../../media/ppl-digital-logo.png" alt="PPL Digital Logo">
+            </a>
+            <button class="pcg-header__nav-btn navbar-toggler collapsed pcg-contrast__btn"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarDropdown"
+                    aria-controls="navbarDropdown"
+                    aria-expanded="false"
+                    aria-label="Menu">
+            </button>
+            <div class="pcg-header__nav navbar-collapse collapse" id="navbarDropdown">
+                {{> ./navigation/navigation}}
+                {{> ../search-bar/search-bar searchBarParentSelector="pcg-header__search"}}
+                <a href="#" class="pcg-main-button pcg-header__button">Request a demo</a>
+            </div>
+        </div>
+    </div>
+</header>
+

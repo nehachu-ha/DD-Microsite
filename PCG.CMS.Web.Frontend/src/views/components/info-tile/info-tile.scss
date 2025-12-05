@@ -1,0 +1,44 @@
+.pcg-info-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    height: 100%;
+    color: $navy-color;
+    text-decoration: none;
+    word-break: break-word;
+
+    @include hover-focus-active() {
+        color: $navy-color;
+
+        .pcg-info-tile__title {
+            text-decoration: underline;
+        }
+    }
+
+    &__image {
+        @include pcg-responsive-block(1.26, 1);
+        flex-shrink: 0;
+        border-radius: 1.25rem;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        height: 100%;
+    }
+
+    &__title {
+        margin-bottom: 0;
+        font-size: $h3-font-size;
+        color: $blue-color;
+
+        @include media-breakpoint-down(lg) {
+            font-size: $h3-font-size-mobile;
+        }
+    }
+
+    &__text {
+        @include disable-rte-spacing();
+    }
+}

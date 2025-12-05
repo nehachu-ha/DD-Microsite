@@ -1,0 +1,16 @@
+.pcg-benefits-section {
+    scroll-margin-top: 165px;
+
+    &__list {
+        @include list-unstyled();
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 48px 80px;
+        margin-bottom: 0;
+
+        @include media-breakpoint-down(lg) {
+            grid-template-columns: 1fr;
+            gap: 48px;
+        }
+    }
+}

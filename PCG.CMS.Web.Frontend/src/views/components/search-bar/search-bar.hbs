@@ -1,0 +1,42 @@
+<form action="" method="post" class="pcg-search-bar {{searchBarParentSelector}} js-search-bar" role="search" aria-expanded="false">
+    <button type="button" class="pcg-search-bar__toggle js-search-bar-toggle" aria-label="Open search"></button>
+
+    <label for="search-pane" class="visually-hidden">Search PPL Digital</label>
+    <input id="search-pane" type="text" class="pcg-search-bar__input js-search-bar-input" placeholder="Search PPL Digital">
+
+    <button type="submit" class="pcg-search-bar__submit js-search-bar-submit" aria-label="Submit search"></button>
+</form>
+
+
+<script>
+    const searchPane = document.querySelector('.js-search-bar');
+    const toggleButton = document.querySelector('.js-search-bar-toggle');
+    const submitButton = document.querySelector('.js-search-bar-submit');
+    const input = document.querySelector('.js-search-bar-input');
+
+    toggleButton.addEventListener('click', () => {
+        searchPane.classList.add('open');
+        searchPane.setAttribute('aria-expanded', 'true');
+
+        setTimeout(() => input.focus(), 150);
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && searchPane.classList.contains('open')) {
+            closeSearch();
+        }
+    });
+
+    document.addEventListener('mousedown', (e) => {
+        if (!searchPane.contains(e.target) && searchPane.classList.contains('open')) {
+            closeSearch();
+        }
+    });
+
+    function closeSearch() {
+        input.value = '';
+        searchPane.classList.remove('open');
+        searchPane.setAttribute('aria-expanded', 'false');
+        toggleButton.focus();
+    }
+</script>

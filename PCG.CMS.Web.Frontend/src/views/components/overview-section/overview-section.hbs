@@ -1,0 +1,28 @@
+<section {{#unless isInfoBlock}}id="overview-section"{{/unless}}
+        class="pcg-content-section pcg-overview-section {{#if isInfoBlock}}pcg-overview-section--info{{/if}}">
+    <div class="pcg-overview-section__content  container">
+        <div class="pcg-overview-section__desc">
+            <h2 class="pcg-overview-section__title">Overview</h2>
+            <div class="pcg-overview-section__text pcg-rte-wrapper">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                    ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                    reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                    sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
+                    est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                    ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                    officia deserunt mollit anim id est laborum.</p>
+            </div>
+            {{#if isInfoBlock}}
+                <a href="#" class="pcg-overview-section__btn pcg-secondary-button">Learn more</a>
+            {{/if}}
+        </div>
+        <div class="pcg-overview-section__image">
+            <img src="../../../media/content-image.png" alt="">
+        </div>
+    </div>
+</section>

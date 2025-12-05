@@ -1,0 +1,121 @@
+//.pcg-search-bar {
+//    position: relative;
+//    flex-shrink: 0;
+//    width: 2.5rem;
+//    transition: width 0.35s ease;
+//    overflow: hidden;
+//
+//    &__input {
+//        width: 100%;
+//        padding: 0.625rem 1.25rem 0.625rem 2.875rem;
+//        font-size: $font-size-18;
+//        color: $navy-color;
+//        background-color: #F4F4FB;
+//        border: 1px solid rgba(#072154, 0.25);
+//        border-radius: 40px;
+//        opacity: 0;
+//        transform: translateX(-100%);
+//        transition: transform 0.35s ease, opacity 0.3s ease;
+//
+//        &::placeholder {
+//            color: $navy-color;
+//        }
+//    }
+//
+//    &__submit {
+//        position: absolute;
+//        top: 4px;
+//        bottom: 0;
+//        left: 1.25rem;
+//        z-index: 2;
+//        @include reset-button-styles();
+//        color: $navy-color;
+//
+//        @include fontello-icon-before(icon-search, inherit) {
+//            font-size: $font-size-20;
+//        }
+//    }
+//
+//    &.open {
+//        width: 18.75rem;
+//
+//        .pcg-search-bar__input {
+//            transform: translateX(0);
+//            opacity: 1;
+//        }
+//    }
+//}
+
+.pcg-search-bar {
+    position: relative;
+    flex-shrink: 0;
+    width: 2.5rem;
+    transition: width 0.35s ease;
+    overflow: hidden;
+
+    &__toggle {
+        position: absolute;
+        top: 4px;
+        left: 0;
+        width: 2.5rem;
+        height: 2.5rem;
+        z-index: 3;
+        @include reset-button-styles();
+        color: $navy-color;
+
+        @include fontello-icon-before(icon-search, inherit) {
+            font-size: $font-size-20;
+        }
+    }
+
+    &__input {
+        width: 100%;
+        padding: 0.625rem 1.25rem 0.625rem 2.875rem;
+        font-size: $font-size-18;
+        color: $navy-color;
+        background-color: #F4F4FB;
+        border: 1px solid rgba(#072154, 0.25);
+        border-radius: 40px;
+        opacity: 0;
+        transform: translateX(-100%);
+        transition: transform 0.35s ease, opacity 0.3s ease;
+        pointer-events: none; /* NEW: prevent focus before visible */
+
+        &::placeholder {
+            color: $navy-color;
+        }
+    }
+
+    &__submit {
+        display: none;
+        position: absolute;
+        top: 4px;
+        bottom: 0;
+        left: 1rem;
+        z-index: 2;
+        @include reset-button-styles();
+        color: $navy-color;
+
+        @include fontello-icon-before(icon-search, inherit) {
+            font-size: $font-size-20;
+        }
+    }
+
+    &.open {
+        width: 18.75rem;
+
+        .pcg-search-bar__input {
+            transform: translateX(0);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .pcg-search-bar__toggle {
+            display: none;
+        }
+
+        .pcg-search-bar__submit {
+            display: block;
+        }
+    }
+}

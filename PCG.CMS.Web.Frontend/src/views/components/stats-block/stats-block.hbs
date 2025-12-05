@@ -1,0 +1,56 @@
+<section class="pcg-stats-section container" aria-label="stats section">
+    <article class="pcg-stats-block pcg-slick-slider js-pcg-quality-slider" aria-label="stats slider">
+        {{#repeat 4}}
+            <div>
+                <div class="pcg-stats-block__content js-rolling-number" data-id="{{@index}}">
+                    <div class="pcg-stats-block__inner">
+                        <!--value color options: 1E25AA, 170C47, D90078-->
+                        <span class="pcg-stats-block__value" style="color: #D90078">
+                            <span class="js-rolling-number__value" data-target-value="1{{@index}}0">0</span>%
+                        </span>
+                        {{#unless ../disableImage}}
+                            <img src="../../../media/chart-down.png" class="pcg-stats-block__img" alt="">
+                        {{/unless}}
+                    </div>
+                    <span class="pcg-stats-block__desc">Lorem ipsum dolor sit amet, consectetur adipisicing</span>
+                </div>
+            </div>
+        {{/repeat}}
+    </article>
+
+</section>
+
+<script type="text/javascript">
+    $(function () {
+        const $sliderContext = $('.js-pcg-quality-slider');
+
+        $.pcg.widgets.homeSlickComponent.init($sliderContext, {
+            dots: true,
+            arrows: false,
+            slidesToShow: 4,
+            infinite: true,
+            responsive: [
+                {
+                    breakpoint: 1200,
+                    settings: {
+                        slidesToShow: 3
+                    }
+                },
+                {
+                    breakpoint: 992,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 1
+                    }
+                }
+            ]
+        });
+
+        // $jquery.pcg.frontend.rollingNumberService.init($sliderContext);
+    });
+</script>

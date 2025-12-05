@@ -1,0 +1,103 @@
+.pcg-slick-slider {
+    position: relative;
+    @include slick-smooth-loading();
+
+    .slick-list {
+        overflow: hidden;
+        margin: 0 -1.25rem;
+    }
+
+    .slick-track {
+        display: flex;
+        flex-grow: 1;
+    }
+
+    .slick-slide {
+        height: auto;
+        margin: 0 1.25rem;
+        align-items: stretch;
+
+        > div {
+            height: 100%;
+            display: flex;
+            align-items: stretch;
+        }
+    }
+
+    .slick-arrow {
+        position: absolute;
+        z-index: 100;
+        top: -66px;
+        width: 2.8125rem;
+        height: 2.8125rem;
+        margin: 0;
+        padding: 0;
+        font-size: 0;
+        cursor: pointer;
+        border: none;
+        border-radius: 50%;
+        background-color: $navy-color;
+
+        &:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px $gray-color;
+        }
+    }
+
+    .slick-prev {
+        left: calc(100% - 7rem);
+
+        @include fontello-icon-before(icon-left, $white-color) {
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            opacity: 1;
+        }
+    }
+
+    .slick-next {
+        right: 0;
+
+        @include fontello-icon-before(icon-right, $white-color) {
+            position: absolute;
+            top: 50%;
+            left: 13px;
+            transform: translateY(-50%);
+            opacity: 1;
+        }
+    }
+
+    .slick-dots {
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        gap: 0.25rem;
+        @include list-unstyled();
+
+        li {
+            width: 10px;
+            height: 10px;
+        }
+
+        button {
+            width: 10px;
+            height: 10px;
+            padding: 0;
+            font-size: 0;
+            background-color: $white-color;
+            border: 1px solid $navy-color;
+            border-radius: 50%;
+
+            &::before {
+                display: none;
+            }
+        }
+
+        .slick-active {
+            button {
+                background-color: $navy-color;
+            }
+        }
+    }
+}

@@ -1,0 +1,21 @@
+.pcg-pricing-block {
+    scroll-margin-top: 165px;
+
+    &__table-desktop {
+        @include media-breakpoint-down(lg) {
+            display: none;
+        }
+    }
+
+    &__table-mobile {
+        @include media-breakpoint-up(lg) {
+            display: none;
+        }
+    }
+
+    &__btn {
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+    }
+}

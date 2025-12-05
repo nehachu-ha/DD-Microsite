@@ -1,0 +1,142 @@
+.pcg-header {
+    &__top {
+        background-color: $navy-color;
+    }
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem 1.25rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+
+        @include media-breakpoint-down(lg) {
+            flex-direction: column;
+        }
+    }
+
+    &__top-menu {
+        @include media-breakpoint-up(lg) {
+            margin-left: auto;
+        }
+    }
+
+    &__main {
+        padding: 0;
+    }
+
+    &__content {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+        padding-top: 1.25rem;
+        padding-bottom: 1.25rem;
+
+        @include media-breakpoint-down(lg) {
+            justify-content: space-between;
+            gap: 1rem;
+        }
+    }
+
+    &__logo {
+        flex-shrink: 0;
+        display: inline-block;
+
+        img {
+            max-height: 4.375rem;
+
+            @include media-breakpoint-down(lg) {
+                max-height: 2.5rem;
+            }
+        }
+    }
+
+    &__nav-btn {
+        @include reset-button-styles();
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 2.625rem;
+        height: 2.625rem;
+        font-size: $font-size-26;
+        color: $navy-color;
+        text-align: center;
+        border-radius: 0;
+
+        &:focus {
+            box-shadow: none;
+        }
+
+        @include focus-visible();
+
+        @include fontello-icon-before(icon-menu, inherit);
+
+        &::after {
+            content: 'Menu';
+            font-size: $font-size-12;
+        }
+
+        &:not(.collapsed) {
+            @include fontello-icon-before(icon-cancel, inherit);
+
+            &::after {
+                content: 'Close';
+            }
+        }
+    }
+
+    &__nav {
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+
+        @include media-breakpoint-down(lg) {
+            top: calc(100% + 2px);
+            right: 0;
+            left: 0;
+            flex-direction: column;
+            background-color: $white-color;
+        }
+    }
+
+    &__search {
+        max-width: 28.125rem;
+
+        @include media-breakpoint-down(lg) {
+            display: none;
+        }
+    }
+
+    &__button {
+        @include media-breakpoint-down(lg) {
+            align-self: flex-start;
+        }
+    }
+}
+
+.pcg-nav-list {
+    @include list-unstyled();
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    margin-bottom: 0;
+
+    &__link {
+        font-size: $font-size-18;
+        font-weight: $font-weight-bold;
+        color: $white-color;
+        text-decoration: none;
+
+        @include hover-focus-active() {
+            color: $white-color;
+            text-decoration: underline;
+        }
+
+        @include media-breakpoint-down(lg) {
+            font-size: $font-size-base;
+        }
+    }
+}

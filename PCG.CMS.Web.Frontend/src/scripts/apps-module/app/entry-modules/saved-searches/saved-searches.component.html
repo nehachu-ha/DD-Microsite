@@ -1,0 +1,15 @@
+<form [formGroup]="savedSearchesForm.nativeForm">
+    <div *ngIf="savedSearchResults && savedSearchResults.pageItems.length !== 0" class="pcg-cards-grid pcg-saved-searches-page__cards pcg-contrast__bg-alt">
+        <div *ngFor="let savedSearchItem of savedSearchResults.pageItems" class="pcg-cards-grid__item">
+            <pcg-ng-saved-searches-item-card [itemToDisplay]="savedSearchItem">
+            </pcg-ng-saved-searches-item-card>
+        </div>
+    </div>
+
+    <!-- If there is no saved searches remove class "hidden"-->
+    <div [ngClass]="{'hidden': (savedSearchResults && savedSearchResults.pageItems.length > 0)}" class="pcg-saved-searches-page__no-results pcg-contrast__color-main">
+        <div class="pcg-saved-searches-page__image pcg-contrast__bg-alt pcg-contrast__color-main"></div>
+        <h2 class="pcg-saved-searches-page__title">No saved searches</h2>
+        <p class="pcg-saved-searches-page__text">You don't have any saved searches yet</p>
+    </div>
+</form>

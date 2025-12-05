@@ -1,0 +1,38 @@
+<article class="pcg-slick-slider js-pcg-solution-slider" aria-label="solution slider">
+    {{#repeat 6}}
+        <div>
+            {{> ../../tile/tile tileModifier="secondary"}}
+        </div>
+    {{/repeat}}
+</article>
+
+<script>
+    $(function () {
+        const $sliderContext = $('.js-pcg-solution-slider');
+
+        $.pcg.widgets.homeSlickComponent.init($sliderContext, {
+            arrows: true,
+            autoplay: false,
+            autoplaySpeed: 3000,
+            dots: false,
+            slidesToScroll: 1,
+            slidesToShow: 3,
+            prevArrow: "<button class=\"slick-prev slick-arrow\" aria-label=\"Previous Slide\" type=\"button\">Previous Slide</button>",
+            nextArrow: "<button class=\"slick-next slick-arrow\" aria-label=\"Next Slide\" type=\"button\">Next Slide</button>",
+            responsive: [
+                {
+                    breakpoint: 1200,
+                    settings: {
+                        slidesToShow: 2,
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 1,
+                    }
+                }
+            ],
+        });
+    });
+</script>

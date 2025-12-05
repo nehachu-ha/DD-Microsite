@@ -1,0 +1,16 @@
+<!-- add class open on click to edit button-->
+<div class="pcg-saved-search-card pcg-contrast-saved-search-card" [ngClass]="{'open': isOpen}">
+    <div class="pcg-saved-search-card__wrapper">
+        <div class="pcg-saved-search-card__title">
+            <a href="{{itemToDisplay.url}}" class="pcg-saved-search-card__link">{{itemToDisplay.name}}</a>
+            <label for="searchTitle_{{itemToDisplay.id}}" class="visually-hidden">Search title</label>
+            <input type="text" class="pcg-saved-search-card__input" [id]="'searchTitle_' + itemToDisplay.id" #searchTitle placeholder="Give you search a name" [ngModel]="itemToDisplay.name">
+        </div>
+        <button class="pcg-saved-search-card__edit" (click)="onEditCardButtonClicked()"> <span class="visually-hidden">Edit</span></button>
+    </div>
+    <p class="pcg-saved-search-card__text">{{itemToDisplay.filters}}</p>
+    <div class="pcg-saved-search-card__actions">
+        <button class="pcg-saved-search-card__btn" (click)="onSaveCardButtonClicked(searchTitle.value)">Done</button>
+        <button class="pcg-saved-search-card__btn pcg-saved-search-card__btn--inverse" (click)="onRemoveCardButtonClicked()">Remove</button>
+    </div>
+</div>

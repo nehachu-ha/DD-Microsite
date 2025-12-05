@@ -1,0 +1,46 @@
+<div class="pcg-pricing-table-wrapper">
+    <table class="pcg-pricing-table">
+
+        <colgroup>
+            <col class="pcg-pricing-table__desc-col">
+            <col class="pcg-pricing-table__equal-col">
+            <col class="pcg-pricing-table__equal-col">
+            <col class="pcg-pricing-table__equal-col">
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th scope="col"></th>
+                <th scope="col">Bronze</th>
+                <th scope="col">Silver</th>
+                <th scope="col">Gold</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {{#repeat 7}}
+            <tr>
+                <th scope="row">
+                    <span class="pcg-pricing-table__title">Custom notifications</span>
+                    <span class="pcg-pricing-table__text">Lorem ipsum dolor sit amet, consectetur.</span>
+                </th>
+                <td>
+                    {{#if ../isIncludedForBronze}}
+                        <span class="pcg-pricing-table__check" aria-label="Included"></span>
+                    {{/if}}
+                </td>
+                <td>
+                    {{#if ../isIncludedForSilver}}
+                        <span class="pcg-pricing-table__check" aria-label="Included"></span>
+                    {{/if}}
+                </td>
+                <td>
+                    {{#if ../isIncludedForGold}}
+                        <span class="pcg-pricing-table__check" aria-label="Included"></span>
+                    {{/if}}
+                </td>
+            </tr>
+        {{/repeat}}
+        </tbody>
+    </table>
+</div>

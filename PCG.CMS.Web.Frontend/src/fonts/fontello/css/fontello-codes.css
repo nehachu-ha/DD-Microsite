@@ -1,0 +1,17 @@
+
+.icon-search:before { content: '\e802'; } /* '' */
+.icon-check:before { content: '\e804'; } /* '' */
+.icon-play:before { content: '\e805'; } /* '' */
+.icon-pause:before { content: '\e807'; } /* '' */
+.icon-cancel:before { content: '\e81d'; } /* '' */
+.icon-x:before { content: '\e85a'; } /* '' */
+.icon-mail:before { content: '\e85b'; } /* '' */
+.icon-linkedin:before { content: '\e85c'; } /* '' */
+.icon-youtube:before { content: '\e85d'; } /* '' */
+.icon-facebook:before { content: '\e85e'; } /* '' */
+.icon-down:before { content: '\f004'; } /* '' */
+.icon-up:before { content: '\f005'; } /* '' */
+.icon-right:before { content: '\f006'; } /* '' */
+.icon-left:before { content: '\f007'; } /* '' */
+.icon-link-ext:before { content: '\f08e'; } /* '' */
+.icon-menu:before { content: '\f0c9'; } /* '' */

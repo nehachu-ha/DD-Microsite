@@ -1,0 +1,66 @@
+@mixin pcg-rte-wrapper__formats() {
+    .pcg-rte-button {
+        display: inline-block;
+        padding: 1.25rem 2.5rem;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+        color: $white-color;
+        background-color: $navy-color;
+        border-radius: 10px;
+        border: 2px solid $navy-color;
+        text-decoration: none;
+        cursor: pointer;
+        text-align: center;
+
+        @include hover-focus-active() {
+            color: $white-color;
+            background-color: $navy-color-100;
+            border-color: $navy-color-100;
+            text-decoration: underline;
+        }
+
+        a {
+            display: block;
+            font-size: inherit;
+            color: inherit;
+            text-decoration: none;
+
+            @include hover-focus-active() {
+                color: inherit;
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .pcg-rte-heading-1 {
+        font-size: $h1-font-size;
+
+        @include media-breakpoint-down(lg) {
+            font-size: $h1-font-size-mobile;
+        }
+    }
+
+    .pcg-rte-heading-2 {
+        font-size: $h2-font-size;
+
+        @include media-breakpoint-down(lg) {
+            font-size: $h2-font-size-mobile;
+        }
+    }
+
+    .pcg-rte-heading-3 {
+        font-size: $h3-font-size;
+
+        @include media-breakpoint-down(lg) {
+            font-size: $h3-font-size-mobile;
+        }
+    }
+
+    .pcg-rte-heading-4 {
+        font-size: $h4-font-size;
+
+        @include media-breakpoint-down(lg) {
+            font-size: $h4-font-size-mobile;
+        }
+    }
+}

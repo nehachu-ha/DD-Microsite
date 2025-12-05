@@ -1,0 +1,37 @@
+.pcg-search-modal-mobile {
+    @include media-breakpoint-up(lg) {
+        display: none;
+    }
+
+    &__btn {
+        @include reset-button-styles();
+        width: 2.625rem;
+        height: 2.625rem;
+        padding: 0.25rem;
+        color: $navy-color;
+
+        @include fontello-icon-before(icon-search, inherit) {
+            font-size: $font-size-26;
+        }
+    }
+
+    .modal-content {
+        padding: 2.5rem 1.25rem;
+        background-color: $white-color;
+    }
+
+
+    &__close {
+        @include reset-button-styles();
+        margin: 80px auto 0 auto;
+        width: 46px;
+        height: 46px;
+        color: $white-color;
+        background-color: $navy-color;
+        border-radius: 50%;
+
+        @include fontello-icon-before(icon-cancel, inherit) {
+            font-size: $font-size-26;
+        }
+    }
+}

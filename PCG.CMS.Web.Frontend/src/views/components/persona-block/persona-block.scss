@@ -1,0 +1,36 @@
+.pcg-persona-block {
+    &__inner {
+        max-width: 80%;
+        margin: 0 auto;
+
+        @include media-breakpoint-down(md) {
+            max-width: 100%;
+        }
+    }
+
+    &__title {
+        margin-bottom: 2.5rem;
+        text-align: center;
+    }
+
+    &__list {
+        @include list-unstyled();
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2.5rem;
+        margin-bottom: 0;
+    }
+
+    &__item {
+        max-width: calc(33.33% - 1.725rem);
+
+        @include media-breakpoint-down(xl) {
+            max-width: calc(50% - 1.25rem);
+        }
+
+        @include media-breakpoint-down(lg) {
+            max-width: 100%;
+        }
+    }
+}

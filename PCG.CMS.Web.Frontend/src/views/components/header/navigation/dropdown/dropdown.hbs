@@ -1,0 +1,29 @@
+<div class="pcg-dropdown dropdown pcg-contrast-dropdown">
+    <button class="pcg-dropdown__btn pcg-nav-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Dropdown btn
+    </button>
+    <div class="dropdown-menu pcg-dropdown__menu">
+        <div class="pcg-dropdown__header">
+            <h2 class="pcg-dropdown__title">Products</h2>
+            <button class="pcg-dropdown__close" type="button" aria-label="close"></button>
+        </div>
+        <ul class="pcg-dropdown__list">
+            {{#repeat 7}}
+                <li class="pcg-dropdown__item">
+                    <a href="#" class="pcg-dropdown__link">
+                        <div class="pcg-dropdown__image">
+                            <img src="../../../../../media/nav-icon.png" alt="">
+                        </div>
+                        <div class="pcg-dropdown__text">
+                            <h3 class="pcg-dropdown__heading">Heading</h3>
+                            <p class="pcg-dropdown__desc">Small description max 6 words</p>
+                        </div>
+                    </a>
+                </li>
+            {{/repeat}}
+            <li class="pcg-dropdown__item">
+                <a href="#" class="pcg-dropdown__view-all">View All Products</a>
+            </li>
+        </ul>
+    </div>
+</div>

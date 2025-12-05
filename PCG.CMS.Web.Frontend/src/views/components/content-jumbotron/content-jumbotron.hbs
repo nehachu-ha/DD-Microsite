@@ -1,0 +1,22 @@
+<div class="pcg-content-jumbotron {{#if isShowcasePage}}pcg-content-jumbotron--showcase{{/if}}">
+    <div class="pcg-content-jumbotron__wrapper container">
+        <div class="pcg-content-jumbotron__inner">
+            {{#unless isHomepage}}
+                {{> ../breadcrumbs/breadcrumbs}}
+            {{/unless}}
+            <div class="pcg-content-jumbotron__desc">
+                <h1 class="pcg-content-jumbotron__title">{{title}}</h1>
+                <div class="pcg-content-jumbotron__text pcg-rte-wrapper">
+                    <p>Promote and manage events within your website</p>
+                </div>
+            </div>
+            <div class="pcg-content-jumbotron__actions">
+                <a href="#" class="pcg-main-button">Request a demo</a>
+                <a href="#" class="pcg-secondary-button">Learn more</a>
+            </div>
+        </div>
+        <div class="pcg-content-jumbotron__image">
+            <img src="../../../media/content-image.png" alt="">
+        </div>
+    </div>
+</div>

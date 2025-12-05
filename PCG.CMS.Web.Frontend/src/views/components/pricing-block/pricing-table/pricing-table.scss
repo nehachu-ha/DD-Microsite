@@ -1,0 +1,61 @@
+.pcg-pricing-table-wrapper {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+}
+
+.pcg-pricing-table {
+    width: max-content;
+    min-width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+
+    &__desc-col {
+        width: 515px;
+    }
+
+    &__equal-col {
+        width: calc((100% - 515px) / 3);
+        min-width: 190px;
+    }
+
+    thead th {
+        padding: 1rem 1.25rem;
+        font-size: $font-size-24;
+        font-weight: $font-weight-bold;
+        color: $white-color;
+        background: $navy-color;
+        text-align: center;
+    }
+
+    tbody th {
+        text-align: left;
+        padding: 0.5rem 1.25rem;
+        border: 3px solid $gray-color;
+    }
+
+    tbody td {
+        padding: 0.5rem 1.25rem;
+        text-align: center;
+        border: 3px solid $gray-color;
+    }
+
+    &__title {
+        display: block;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+        margin-bottom: 0.25rem;
+    }
+
+    &__text {
+        font-size: $font-size-18;
+        font-weight: $font-weight-normal;
+    }
+
+    &__check {
+        @include fontello-icon-before(icon-check, inherit) {
+            font-size: 30px;
+        }
+    }
+}

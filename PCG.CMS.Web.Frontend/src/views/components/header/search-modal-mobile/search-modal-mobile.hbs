@@ -1,0 +1,18 @@
+<div class="pcg-search-modal-mobile">
+    <button type="button" class="pcg-search-modal-mobile__btn" aria-label="Search modal button"
+            data-bs-toggle="modal" data-bs-target="#mobileSearchModal">
+    </button>
+    <div class="modal fade"
+         id="mobileSearchModal"
+         tabindex="-1"
+         aria-label="Mobile Search Modal"
+         aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen-lg-down">
+            <div class="modal-content">
+                {{> ./search/search}}
+                <button type="button" class="pcg-search-modal-mobile__close"
+                        data-bs-dismiss="modal" aria-label="Close modal"></button>
+            </div>
+        </div>
+    </div>
+</div>

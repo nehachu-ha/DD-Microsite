@@ -1,0 +1,46 @@
+{
+    "extends": [
+        "stylelint-config-twbs-bootstrap"
+    ],
+    "plugins": [
+        "@stylistic/stylelint-plugin"
+    ],
+    "ignoreFiles": [
+        "./src/**/*.scss",
+        "./src/**/*.css"
+    ],
+    "rules": {
+        "@stylistic/color-hex-case": "upper",
+        "@stylistic/indentation": 4,
+        "@stylistic/number-leading-zero": "always",
+        "@stylistic/number-no-trailing-zeros": null,
+        "color-hex-length": "long",
+        "declaration-no-important": null,
+        "font-weight-notation": null,
+        "no-empty-source": null,
+        "order/properties-alphabetical-order": null,
+        "order/properties-order": ["margin", "padding"],
+        "scss/load-no-partial-leading-underscore": null,
+        "selector-no-qualifying-type": [
+            true,
+            {
+                "ignore": [
+                    "class",
+                    "attribute"
+                ]
+            }
+        ],
+        "selector-class-pattern": null,
+        "selector-attribute-quotes": "never",
+        "selector-no-vendor-prefix": null,
+        "property-no-vendor-prefix": [
+            true,
+            {
+                "ignoreProperties": [
+                    "appearance"
+                ]
+            }
+        ],
+        "selector-max-compound-selectors": null
+    }
+}

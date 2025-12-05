@@ -1,0 +1,41 @@
+.pcg-breadcrumbs {
+    @include list-unstyled();
+    margin-bottom: 0;
+
+    &__item {
+        display: inline-block;
+        margin: 0.125rem 0;
+        color: $pink-color;
+
+        &:not(:last-of-type) {
+            @include fontello-icon-after(icon-right, inherit) {
+                font-size: $font-size-base;
+            }
+        }
+    }
+
+    &__link {
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+        color: $pink-color;
+
+        @include hover-focus-active() {
+            color: $pink-color-100;
+        }
+
+        &--active {
+           color: $navy-color;
+
+            @include hover-focus-active() {
+                text-decoration: none;
+                color: $navy-color;
+                pointer-events: none;
+            }
+        }
+
+        @include media-breakpoint-down(lg) {
+            font-size: $font-size-base;
+        }
+    }
+}
+

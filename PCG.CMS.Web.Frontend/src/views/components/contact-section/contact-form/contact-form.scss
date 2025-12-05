@@ -1,0 +1,40 @@
+.pcg-contact-form {
+    &__row {
+        row-gap: 22px;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__label {
+        margin-bottom: 0.5rem;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+    }
+
+    &__input {
+        padding: 1rem;
+        font-size: $font-size-18;
+        font-weight: $font-weight-semibold;
+        color: $navy-color;
+        background-color: $white-color;
+        border: 1px solid $light-purple-color;
+        border-radius: 6px;
+
+        &::placeholder {
+            color: $navy-color;
+        }
+
+        &:disabled {
+            cursor: not-allowed;
+            background-color: $gray-color;
+            border-color: $light-purple-color-100;
+        }
+    }
+
+    &__button {
+        margin-top: 2.5rem;
+    }
+}
